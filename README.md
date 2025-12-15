@@ -151,12 +151,3 @@ For any queries or collaboration:
 GitHub: https://github.com/WhiteDevil1520
 
 
----
-
-If you want, I can also:
-- Customize this **exactly to your implementation**
-- Add **IEEE-style abstract**
-- Convert this into a **project report PDF**
-- Simplify it for **college submission**
-
-Just tell me what you need next.
